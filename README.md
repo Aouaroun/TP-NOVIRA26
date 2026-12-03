@@ -17,3 +17,4 @@ Four fictional hospitals have analyzed **2,400 synthetic patient records**.
 
 *All patient data and treatments are fictional. Observational results do not establish treatment efficacy.*
 Test feature1
+New molecule
